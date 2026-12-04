@@ -35,6 +35,7 @@
 * **Distributed AI Inference:** Multi-cluster LLM serving with **llama.cpp, vLLM, SGLang, LMStudio, LiteLLM** frameworks
 * **Multi-Device GPU Acceleration:** Mac mini (LMStudio) + AMD ROCm VM cluster for diverse inference workloads, quantization strategies, and model optimization
 * **AI Stack Architecture:** Docker containerization, Proxmox virtualization, NFS/ZFS hybrid storage, VRAM management, and ComfyUI image generation pipelines
+* **Edge Serverless AI & RAG:** Cloudflare Pages Functions + Workers AI (`Llama 3.3 70B`), build-time RAG indexing over GitHub & portfolio data, and OWASP LLM Top 10 guardrails (`LLM01` context delimiters, zero tool execution, Origin/rate limits)
 * **Production Observability:** Real-time metrics (Prometheus, Grafana, Loki) for hardware health, latency analysis, model throughput, and inference SLAs
 
 ### ☁️ Cloud & Enterprise Architecture
@@ -55,6 +56,11 @@
 ---
 
 ## 📂 Featured Projects
+
+### 🔭 [Portfolio OS & NicolAIs Bot](https://nick-t.net) | Ubuntu-Themed Interactive Portfolio & Serverless RAG Assistant
+* **Serverless Edge AI:** Built **NicolAIs Bot** on **Cloudflare Pages Functions** + **Cloudflare Workers AI** (`Llama 3.3 70B`) with zero cold-start server management
+* **Build-Time RAG Pipeline:** Automated indexer (`scripts/build-rag.mjs`) parsing portfolio resume/skills and public GitHub repository READMEs into structured retrieval chunks
+* **OWASP LLM Security:** Hardened against prompt injection (`LLM01`), XSS (`LLM05` safe React linkification), excessive agency (`LLM06` zero tools), and abuse (`LLM10` edge Origin + rate/token caps)
 
 ### 🔭 [AI Stack](https://github.com/nicolasnkGH/ai-stack) | Self-Hosted GPU-Accelerated AI Platform
 *Production-grade containerized platform for operating and evaluating GPU-accelerated AI workloads at scale.*
@@ -90,7 +96,7 @@
 | Category | Technologies |
 | :--- | :--- |
 | **Cloud Platforms** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white) |
-| **AI/ML Inference** | ![llama.cpp](https://img.shields.io/badge/llama.cpp-FF6B6B?style=flat-square&logo=openai&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-4285F4?style=flat-square) ![SGLang](https://img.shields.io/badge/SGLang-FF6B6B?style=flat-square) ![LMStudio](https://img.shields.io/badge/LMStudio-9F7AEA?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-4285F4?style=flat-square) |
+| **AI/ML Inference** | ![llama.cpp](https://img.shields.io/badge/llama.cpp-FF6B6B?style=flat-square&logo=openai&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-4285F4?style=flat-square) ![SGLang](https://img.shields.io/badge/SGLang-FF6B6B?style=flat-square) ![LMStudio](https://img.shields.io/badge/LMStudio-9F7AEA?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-4285F4?style=flat-square) ![Cloudflare Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Serverless RAG](https://img.shields.io/badge/Serverless_RAG-10B981?style=flat-square) ![OWASP LLM Security](https://img.shields.io/badge/OWASP_LLM_Security-DC2626?style=flat-square) |
 | **Container & Orchestration** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white) |
 | **Infrastructure as Code** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0F0F?style=flat-square&logo=ansible&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) |
 | **CI/CD & Automation** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square&logo=azure-devops&logoColor=white) |
